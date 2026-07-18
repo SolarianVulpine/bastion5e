@@ -1,0 +1,13 @@
+html,
+body,
+#root {
+        height: 100%;
+        margin: 0
+}
+
+button {
+        padding: 6px 10px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        background: #fff
+}
